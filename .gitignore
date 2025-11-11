@@ -1,0 +1,41 @@
+# Python cache / compiled
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+.voice_env/
+
+# SQLite / local vector DB
+memory/
+*.sqlite
+*.db
+
+# Ngrok, cloudflared binaries
+ngrok*
+cloudflared*
+*.deb
+*.zip
+*.tgz
+
+# Keys / Secrets
+*.pub
+*.pem
+*.key
+.env
+
+# Node / web build cache
+node_modules/
+dist/
+build/
+
+# IDE / OS files
+.DS_Store
+*.swp

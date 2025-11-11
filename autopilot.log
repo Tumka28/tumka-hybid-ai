@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/tumenjargal/hy-old/app/autopilot.py", line 1, in <module>
+    send_message(chat_id, answer)
+    ^^^^^^^^^^^^
+NameError: name 'send_message' is not defined
